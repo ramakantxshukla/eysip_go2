@@ -1,0 +1,22 @@
+/**:
+  ros__parameters:
+    joints_map:
+      left_front:
+        - LF_hip_joint
+        - LF_upper_leg_joint
+        - LF_lower_leg_joint
+
+      right_front:
+        - RF_hip_joint
+        - RF_upper_leg_joint
+        - RF_lower_leg_joint
+
+      left_hind:
+        - LR_hip_joint
+        - LR_upper_leg_joint
+        - LR_lower_leg_joint
+
+      right_hind:
+        - RR_hip_joint
+        - RR_upper_leg_joint
+        - RR_lower_leg_joint
